@@ -12,11 +12,11 @@ I want to argue that this reading misses the launch almost entirely, and that th
 
 Vector search in DynamoDB is a new index type created on an attribute that holds an embedding.
 
-You generate the embedding with whatever model you prefer, Titan Text Embeddings on Bedrock, Cohere Embed, an OpenAI embedding model, and write it into the item with an ordinary `PutItem` or `UpdateItem`. DynamoDB stores it in the `List` type it already had, where each element is a `Number` holding one float. No new data type. No schema migration. That is easy to skim past and it is most of why adoption will be fast.
+You generate the embedding with whatever model you prefer, Titan Text Embeddings on Bedrock, Cohere Embed, an OpenAI embedding model, and write it into the item with an ordinary `PutItem` or `UpdateItem`. DynamoDB [replicates it into the index at 32-bit float precision](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/VectorSearch.Requirements.html), so anything you store at higher precision loses precision on the way in. No schema migration. That is easy to skim past and it is most of why adoption will be fast.
 
-You then create the index, declaring dimensions, distance function, and any non-vector attributes you want available as filters. It supports up to 4096 dimensions and Euclidean, Cosine, and Dot product distance. Queries go through a new `SearchVectors` API that takes a query vector, a top K of up to 100, and optional filters, and returns results ranked by similarity.
+You then create the index, declaring dimensions, distance function, and any non-vector attributes you want available as filters. It supports [up to 4096 dimensions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/ServiceQuotas.html) and Euclidean, Cosine, and Dot product distance. Queries go through a new `SearchVectors` API that takes a query vector, a top K of up to 100, and optional filters, and returns results ranked by similarity.
 
-One detail to get right before you write a threshold anywhere, because the direction flips: for Cosine and Euclidean, lower scores mean more similar, with zero meaning identical. For dot product, higher means more similar. AWS also suggests Cosine when your vectors are not already normalized, since it normalizes internally, and Euclidean when magnitude carries meaning. Reverse that comparison and you ship a system that confidently returns the least relevant result available, which is the class of bug that survives a demo and dies in production.
+One detail to get right before you write a threshold anywhere, because the direction flips: for Cosine and Euclidean, lower scores mean more similar, with zero meaning identical. For dot product, higher means more similar. [AWS calls Cosine the safe default](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/VectorSearch.html) when you are unsure, since it compares direction and ignores magnitude, and points to Euclidean when magnitude carries meaning. Reverse that comparison and you ship a system that confidently returns the least relevant result available, which is the class of bug that survives a demo and dies in production.
 
 ## The pipeline you get to delete
 
@@ -28,7 +28,7 @@ It costs a service to run. It costs data movement. It costs a second IAM story a
 
 And it introduces a lag, which is the line item people underestimate, because that lag means the embedding always describes a slightly older version of the row than the one your application just read. Most stale-retrieval behavior I have seen traces to that gap rather than to anything the model did.
 
-Putting the vector on the same item closes the gap by construction. That is a real architectural win and it is why this launch matters. But it is not the part that will decide whether your system is affordable.
+Putting the vector on the same item shrinks that gap. It does not close it: AWS is explicit that [vector indexing happens asynchronously](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/VectorSearch.html) after the write is applied, in every Region including the one you wrote to, so a delay still separates an acknowledged write from a searchable vector. What changes is whose problem that delay is. That is a real architectural win, and it is why this launch matters. But it is not the part that will decide whether your system is affordable.
 
 ## The decision that prices everything
 
@@ -62,13 +62,13 @@ This is why I think "you do not need a vector database anymore" is the wrong tak
 
 Four more limits shape what you can build, none of which appeared in the coverage I read:
 
-**Inline filters are exact match only.** You can narrow on an attribute equaling a value. Range conditions like `BETWEEN` and `BEGINS_WITH` are not supported, so "semantically similar documents from the last thirty days" is not expressible in the query. The workaround is bucketing, encoding a timestamp as a day key or a price as a tier and matching the bucket exactly. It works, at the cost of granularity and a schema decision you have to make correctly before the index exists.
+**Inline filters are exact match only.** You can narrow on an attribute equaling a value. [Comparison, range, and set-membership operators](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/VectorSearch.html) are, in AWS's words, not yet available, so "semantically similar documents from the last thirty days" is not expressible in the query. The workaround is bucketing, encoding a timestamp as a day key or a price as a tier and matching the bucket exactly. It works, at the cost of granularity and a schema decision you have to make correctly before the index exists.
 
 **Top K caps at 100.** Comfortable for ordinary retrieval, tight for anything that does wide recall and then reranks, since 100 candidates going into a reranker is not much headroom. It also caps how far the over-fetch-and-filter workaround can carry you.
 
 **There is no lexical component.** No BM25, no scoring on literal word matches. Hybrid retrieval, which blends literal and semantic matching and frequently beats either alone on document search, is therefore not a single call. You either run a second system for the lexical half and merge in your application, or you accept semantic-only retrieval.
 
-**Responses cap at 16 MB with no pagination.** You cannot ask for the next page. The combination that hits this is a wide projection, large items, and a high top K. If your items are big, narrow the projection or lower the top K.
+**[Responses cap at 16 MB with no pagination.](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/VectorSearch.Requirements.html)** You cannot ask for the next page. The combination that hits this is a wide projection, large items, and a high top K. If your items are big, narrow the projection or lower the top K.
 
 None of this makes it a weak service. It makes it a specific one, and knowing the specifics before you commit is the entire job.
 
@@ -110,7 +110,7 @@ Whichever branch you take, the hardest question is still unanswered, and it is n
 
 An embedding is derived data. It has the same properties as a materialized view: computed from a source at a point in time, and wrong from the moment the source changes and it does not.
 
-Storing the vector on the same item as the source removes the transport gap. It does not remove the recompute question, and in one specific way it makes the failure quieter. If the description changes and nothing regenerates the embedding, you now have an item whose vector misrepresents its own attributes, from inside your source of truth. There is no lagging pipeline to point at. Nothing in the architecture looks broken. There is just a row that retrieves for the wrong queries, indefinitely.
+Storing the vector beside the source shrinks the transport gap. It does not remove the recompute question, and in one specific way it makes the failure quieter. If the description changes and nothing regenerates the embedding, you now have an item whose vector misrepresents its own attributes, from inside your source of truth. There is no lagging pipeline to point at. Nothing in the architecture looks broken. There is just a row that retrieves for the wrong queries, indefinitely.
 
 Model changes have the same shape and almost nobody plans for them on day one. Embeddings from two different models are not comparable, so changing your embedding model is a full backfill of the corpus. Put a model version attribute on the item before you need one.
 
