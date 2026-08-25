@@ -2,11 +2,11 @@
 
 *AWS just made the embedding a column. The interesting consequence is not speed. It is that one data modeling decision, made on day one, now sets your query surface, your latency, and your bill at the same time.*
 
-On August 5, AWS made vector search generally available in Amazon DynamoDB. The announcement led with the numbers you would expect: single-digit millisecond latency, 99 percent plus recall, a design that reaches trillions of vectors, no servers to provision or patch, no maintenance windows.
+On August 5, 2026, AWS made vector search generally available in Amazon DynamoDB. The announcement led with the numbers you would expect: single-digit millisecond latency, 99 percent plus recall, a design that reaches trillions of vectors, no servers to provision or patch, no maintenance windows.
 
 Within a day, most of the commentary had compressed into one sentence. You do not need a vector database anymore.
 
-I want to argue that this reading misses the launch almost entirely, and that the actual story is buried in the pricing page.
+I want to argue that this reading misses the launch almost entirely, and that the actual story is buried in the pricing page. And that the hardest question this raises is not a vector question at all, which is where I end up at the bottom.
 
 ## What shipped
 
@@ -50,9 +50,11 @@ One decision, taken at index creation, before you have real traffic, sets three 
 - **Your latency.** The scoping is what keeps latency predictable as the index grows. The single-digit milliseconds are not free. They are bought with the scope.
 - **Your unit economics.** Narrow partitions mean fewer bytes processed per search, which means a smaller bill, directly and proportionally.
 
+Search is the lever people notice. Writes are the one they find on the invoice. The index meters the data you write into it on the same per-byte basis, with the same one kilobyte minimum, and that is charged on top of the write to the table itself. Every `PutItem` or `UpdateItem` that touches the embedded attribute bills the whole vector again, not a delta, so a 768-dimension vector is roughly three kilobytes charged per write, per item, every time. For a corpus you load once and read forever this rounds to nothing. For anything with churn, product descriptions edited daily, documents that get revised, a support corpus that regenerates on every ticket update, it can exceed the search line entirely. Worth modeling before it surprises you, which is what the `--rewrites` argument in the fuller script is for.
+
 I wrote a small model to see how strong that third effect is. Holding corpus, dimensions, throughput, and top K constant and varying only the fraction of the index each search touches, the modeled monthly search cost moves across roughly four orders of magnitude. Same data. Same queries. Same service. One modeling decision.
 
-I am deliberately not quoting dollar figures, because published rates change and mine are placeholders you should replace. The sensitivity is the finding, not the total. The script is at the end so you can run it against live rates and your own access pattern.
+I am deliberately not quoting dollar figures, because published rates change and mine are placeholders you should replace. The sensitivity is the finding, not the total. That is why the script prints a ratio column next to the dollars: rates rot, ratios do not. The last column is the one to read. The script is at the end so you can run it against live rates and your own access pattern.
 
 This is why I think "you do not need a vector database anymore" is the wrong takeaway. What AWS shipped is not a general-purpose vector database with a convenient location. It is a **tenanted retrieval index**, priced to reward small partitions queried hot. If your access pattern is naturally scoped, per customer, per workspace, per region, per agent session, it is close to ideal. If your access pattern is "search everything," you are about to pay to scan everything, on every query, forever.
 
@@ -78,7 +80,7 @@ Once you start reading these stores by pricing shape rather than by latency, the
 
 **DynamoDB vector search** has no fixed per-request fee at all. You pay purely for bytes written, processed, and stored, with a one kilobyte minimum on writes and searches. For scale, a 768-dimension vector is roughly three kilobytes, so most vector payloads bill purely per byte. The shape rewards small partitions queried at high rates.
 
-**S3 Vectors**, generally available since last December, is the opposite shape. It charges a fixed fee per million queries plus tiered data processing that gets cheaper as the index grows. It holds up to two billion vectors per index and ten thousand indexes per bucket, and AWS puts the reduction in total cost to upload, store, and query at up to ninety percent. Latency lands roughly between a hundred milliseconds and a second. The shape rewards large indexes queried at moderate rates.
+**S3 Vectors**, generally available since December 2025, is the opposite shape. It charges a fixed fee per million queries plus tiered data processing that gets cheaper as the index grows. It holds up to two billion vectors per index and ten thousand indexes per bucket, and AWS puts the reduction in total cost to upload, store, and query at up to ninety percent. Latency lands roughly between a hundred milliseconds and a second. The shape rewards large indexes queried at moderate rates.
 
 Those two sentences are the whole comparison. Not "which is faster."
 
@@ -171,10 +173,14 @@ def monthly(partition_share):
     return ddb, s3v
 
 
-print(f"{'index touched':>14}{'DynamoDB':>14}{'S3 Vectors':>14}")
-for share in (0.0001, 0.001, 0.01, 0.1, 1.0):
-    ddb, s3v = monthly(share)
-    print(f"{share:>13.2%}{ddb:>14,.0f}{s3v:>14,.0f}")
+SHARES = (0.0001, 0.001, 0.01, 0.1, 1.0)
+rows = [(s,) + monthly(s) for s in SHARES]
+base = min(r[1] for r in rows)  # cheapest DynamoDB row, for the ratio column
+
+# The ratio column is the point. Rates rot, ratios do not.
+print(f"{'index touched':>14}{'DynamoDB':>14}{'S3 Vectors':>14}{'DDB vs best':>14}")
+for share, ddb, s3v in rows:
+    print(f"{share:>13.2%}{ddb:>14,.0f}{s3v:>14,.0f}{ddb / base:>13,.0f}x")
 ```
 
 The one line that matters is `scanned = index_gb * GB * partition_share`. DynamoDB meters search on bytes processed, so search cost is linear in the fraction of the index a search touches. Cut that fraction by a factor of a hundred and your search cost falls by roughly the same factor. S3 Vectors charges a fixed fee per query instead, so its column barely moves at all as you change scope.

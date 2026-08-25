@@ -44,7 +44,11 @@ def monthly(partition_share):
     return ddb, s3v
 
 
-print(f"{'index touched':>14}{'DynamoDB':>14}{'S3 Vectors':>14}")
-for share in (0.0001, 0.001, 0.01, 0.1, 1.0):
-    ddb, s3v = monthly(share)
-    print(f"{share:>13.2%}{ddb:>14,.0f}{s3v:>14,.0f}")
+SHARES = (0.0001, 0.001, 0.01, 0.1, 1.0)
+rows = [(s,) + monthly(s) for s in SHARES]
+base = min(r[1] for r in rows)  # cheapest DynamoDB row, for the ratio column
+
+# The ratio column is the point. Rates rot, ratios do not.
+print(f"{'index touched':>14}{'DynamoDB':>14}{'S3 Vectors':>14}{'DDB vs best':>14}")
+for share, ddb, s3v in rows:
+    print(f"{share:>13.2%}{ddb:>14,.0f}{s3v:>14,.0f}{ddb / base:>13,.0f}x")
