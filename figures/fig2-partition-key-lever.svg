@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="940" viewBox="0 0 1600 940">
+<rect width="1600" height="940" fill="#FFFFFF"/>
+<defs>
+<marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5F7285"/></marker>
+<marker id="headTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0E8F9C"/></marker>
+<marker id="headRust" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#B14B33"/></marker>
+<marker id="headAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#C97A1E"/></marker>
+</defs>
+<text x="60" y="56" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="36" fill="#12293D" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">One decision, three consequences</text>
+<text x="60" y="88" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="19" fill="#5F7285" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">What the vector index partition key actually controls</text>
+<rect x="540" y="140" width="520" height="116" rx="12" fill="#12293D" stroke="#12293D" stroke-width="2"/>
+<text x="800.0" y="190" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="26" fill="#FFFFFF" font-weight="bold" text-anchor="middle" letter-spacing="0" font-style="normal">Vector index partition key</text>
+<text x="800.0" y="222" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="16" fill="#9DB4C6" font-weight="normal" text-anchor="middle" letter-spacing="0" font-style="italic">chosen once, at index creation</text>
+<path d="M 800.0 262 L 800.0 318 L 300.0 318 L 300.0 362" fill="none" stroke="#0E8F9C" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="60" y="372" width="480" height="400" rx="12" fill="#FFFFFF" stroke="#0E8F9C" stroke-width="2.5"/>
+<rect x="60" y="372" width="480" height="46" rx="12" fill="#E6F4F5"/>
+<rect x="60" y="406" width="480" height="12" fill="#E6F4F5"/>
+<text x="84" y="402" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="13" fill="#0E8F9C" font-weight="bold" text-anchor="start" letter-spacing="2" font-style="normal">QUERY SURFACE</text>
+<text x="84" y="458" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="22" fill="#12293D" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">What you can ask</text>
+<text x="84" y="494" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Every search runs inside a single</text>
+<text x="84" y="517" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">value of the key. A catalog keyed by</text>
+<text x="84" y="540" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">marketplace searches one marketplace,</text>
+<text x="84" y="563" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">never the whole index.</text>
+<text x="84" y="586" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal"></text>
+<text x="84" y="609" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Global nearest-neighbor across the</text>
+<text x="84" y="632" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">entire corpus is not on the menu.</text>
+<line x1="84" y1="674" x2="516" y2="674" stroke="#D3DCE3" stroke-width="1.5"/>
+<text x="84" y="702" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#0E8F9C" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">This is a tenanted retrieval index,</text>
+<text x="84" y="726" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#0E8F9C" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">not a general vector database.</text>
+<path d="M 800.0 262 L 800.0 318 L 800.0 318 L 800.0 362" fill="none" stroke="#5F7285" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="560" y="372" width="480" height="400" rx="12" fill="#FFFFFF" stroke="#5F7285" stroke-width="2.5"/>
+<rect x="560" y="372" width="480" height="46" rx="12" fill="#F5F8FA"/>
+<rect x="560" y="406" width="480" height="12" fill="#F5F8FA"/>
+<text x="584" y="402" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="13" fill="#5F7285" font-weight="bold" text-anchor="start" letter-spacing="2" font-style="normal">LATENCY</text>
+<text x="584" y="458" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="22" fill="#12293D" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">Why it stays fast</text>
+<text x="584" y="494" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">The key controls how vectors are</text>
+<text x="584" y="517" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">distributed across partitions, which</text>
+<text x="584" y="540" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">is what lets the index scale out</text>
+<text x="584" y="563" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">while latency stays predictable.</text>
+<text x="584" y="586" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal"></text>
+<text x="584" y="609" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Single-digit milliseconds at 99%+</text>
+<text x="584" y="632" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">recall is a consequence of scoping.</text>
+<line x1="584" y1="674" x2="1016" y2="674" stroke="#D3DCE3" stroke-width="1.5"/>
+<text x="584" y="702" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#5F7285" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">The speed is not free.</text>
+<text x="584" y="726" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#5F7285" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">It is bought with the scope.</text>
+<path d="M 800.0 262 L 800.0 318 L 1300.0 318 L 1300.0 362" fill="none" stroke="#C97A1E" stroke-width="2.5" marker-end="url(#head)"/>
+<rect x="1060" y="372" width="480" height="400" rx="12" fill="#FFFFFF" stroke="#C97A1E" stroke-width="2.5"/>
+<rect x="1060" y="372" width="480" height="46" rx="12" fill="#FCF2E4"/>
+<rect x="1060" y="406" width="480" height="12" fill="#FCF2E4"/>
+<text x="1084" y="402" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="13" fill="#C97A1E" font-weight="bold" text-anchor="start" letter-spacing="2" font-style="normal">UNIT ECONOMICS</text>
+<text x="1084" y="458" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="22" fill="#12293D" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">What you pay</text>
+<text x="1084" y="494" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Search is billed on bytes processed,</text>
+<text x="1084" y="517" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">with no capacity units and no fixed</text>
+<text x="1084" y="540" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">per-request fee. A search touches only</text>
+<text x="1084" y="563" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">the portion of the index holding that</text>
+<text x="1084" y="586" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">partition key value.</text>
+<text x="1084" y="609" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal"></text>
+<text x="1084" y="632" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Narrow the partition, shrink the bill.</text>
+<line x1="1084" y1="674" x2="1516" y2="674" stroke="#D3DCE3" stroke-width="1.5"/>
+<text x="1084" y="702" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#C97A1E" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">Your data model is your</text>
+<text x="1084" y="726" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#C97A1E" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">pricing model.</text>
+<rect x="60" y="812" width="1480" height="88" rx="10" fill="#FBEDE9" stroke="#B14B33" stroke-width="1.5"/>
+<text x="84" y="846" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#B14B33" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">Which is why this is the one thing to get right</text>
+<text x="84" y="874" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="16" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">You cannot tune your way out of a partition key. Changing it means building a new index and backfilling the corpus behind it.</text>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1064" viewBox="0 0 1500 1064">
+<rect width="1500" height="1064" fill="#FFFFFF"/>
+<defs>
+<marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5F7285"/></marker>
+<marker id="headTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0E8F9C"/></marker>
+<marker id="headRust" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#B14B33"/></marker>
+<marker id="headAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#C97A1E"/></marker>
+</defs>
+<text x="60" y="54" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="36" fill="#12293D" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">Four places to put embeddings on AWS</text>
+<text x="60" y="86" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="19" fill="#5F7285" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Read the pricing shape, not the latency number. It tells you what each store was built to reward.</text>
+<rect x="60" y="128" width="700" height="424" rx="14" fill="#FFFFFF" stroke="#D3DCE3" stroke-width="2"/>
+<rect x="60" y="128" width="700" height="7" rx="3.5" fill="#0E8F9C"/>
+<text x="90" y="184" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="27" fill="#12293D" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">DynamoDB vector search</text>
+<text x="90" y="220" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#5F7285" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Vectors on the same item as the operational attributes, so</text>
+<text x="90" y="245" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#5F7285" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">one query returns both.</text>
+<circle cx="96" cy="273" r="3.5" fill="#0E8F9C"/>
+<text x="112" y="278" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Search scoped to one partition key value</text>
+<circle cx="96" cy="301" r="3.5" fill="#0E8F9C"/>
+<text x="112" y="306" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Filters exact match only, no ranges</text>
+<circle cx="96" cy="329" r="3.5" fill="#0E8F9C"/>
+<text x="112" y="334" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Top K caps at 100</text>
+<circle cx="96" cy="357" r="3.5" fill="#0E8F9C"/>
+<text x="112" y="362" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">No lexical or BM25 half, so hybrid needs two systems</text>
+<circle cx="96" cy="385" r="3.5" fill="#0E8F9C"/>
+<text x="112" y="390" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Responses cap at 16 MB with no paging</text>
+<rect x="76" y="448" width="668" height="88" rx="10" fill="#F5F8FA"/>
+<text x="94" y="476" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="12" fill="#C97A1E" font-weight="bold" text-anchor="start" letter-spacing="1.8" font-style="normal">PRICING SHAPE</text>
+<text x="94" y="500" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#12293D" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">Pure per byte. No fixed per request fee at all.</text>
+<text x="94" y="524" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="16" fill="#5F7285" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Rewards small partitions queried hot.</text>
+<rect x="780" y="128" width="700" height="424" rx="14" fill="#FFFFFF" stroke="#D3DCE3" stroke-width="2"/>
+<rect x="780" y="128" width="700" height="7" rx="3.5" fill="#8FA1B0"/>
+<text x="810" y="184" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="27" fill="#12293D" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">S3 Vectors</text>
+<text x="810" y="220" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#5F7285" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">The cheapest place to keep a very large index. Up to 2</text>
+<text x="810" y="245" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#5F7285" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">billion vectors per index.</text>
+<circle cx="816" cy="273" r="3.5" fill="#8FA1B0"/>
+<text x="832" y="278" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Latency roughly 100 ms to sub second</text>
+<circle cx="816" cy="301" r="3.5" fill="#8FA1B0"/>
+<text x="832" y="306" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Not a hot path store</text>
+<circle cx="816" cy="329" r="3.5" fill="#8FA1B0"/>
+<text x="832" y="334" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Up to 90% lower total cost to store and query</text>
+<circle cx="816" cy="357" r="3.5" fill="#8FA1B0"/>
+<text x="832" y="362" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">10,000 indexes per vector bucket</text>
+<rect x="796" y="448" width="668" height="88" rx="10" fill="#F5F8FA"/>
+<text x="814" y="476" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="12" fill="#C97A1E" font-weight="bold" text-anchor="start" letter-spacing="1.8" font-style="normal">PRICING SHAPE</text>
+<text x="814" y="500" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#12293D" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">Fixed fee per million queries plus tiered data processing.</text>
+<text x="814" y="524" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="16" fill="#5F7285" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Rewards large indexes queried at moderate rates.</text>
+<rect x="60" y="572" width="700" height="424" rx="14" fill="#FFFFFF" stroke="#D3DCE3" stroke-width="2"/>
+<rect x="60" y="572" width="700" height="7" rx="3.5" fill="#8FA1B0"/>
+<text x="90" y="628" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="27" fill="#12293D" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">OpenSearch Service</text>
+<text x="90" y="664" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#5F7285" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Keyword and vector scoring combined in one query, the</text>
+<text x="90" y="689" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#5F7285" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">thing DynamoDB deliberately omits.</text>
+<circle cx="96" cy="717" r="3.5" fill="#8FA1B0"/>
+<text x="112" y="722" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Range conditions and aggregations included</text>
+<circle cx="96" cy="745" r="3.5" fill="#8FA1B0"/>
+<text x="112" y="750" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Rich metadata filtering</text>
+<circle cx="96" cy="773" r="3.5" fill="#8FA1B0"/>
+<text x="112" y="778" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">A collection or cluster to size and tune</text>
+<circle cx="96" cy="801" r="3.5" fill="#8FA1B0"/>
+<text x="112" y="806" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Capacity billed whether or not you query</text>
+<rect x="76" y="892" width="668" height="88" rx="10" fill="#F5F8FA"/>
+<text x="94" y="920" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="12" fill="#C97A1E" font-weight="bold" text-anchor="start" letter-spacing="1.8" font-style="normal">PRICING SHAPE</text>
+<text x="94" y="944" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#12293D" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">You pay for capacity, not for queries.</text>
+<text x="94" y="968" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="16" fill="#5F7285" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Rewards steady, high value query traffic.</text>
+<rect x="780" y="572" width="700" height="424" rx="14" fill="#FFFFFF" stroke="#D3DCE3" stroke-width="2"/>
+<rect x="780" y="572" width="700" height="7" rx="3.5" fill="#8FA1B0"/>
+<text x="810" y="628" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="27" fill="#12293D" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">Aurora / RDS with pgvector</text>
+<text x="810" y="664" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#5F7285" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Similarity joined to relational data inside a single</text>
+<text x="810" y="689" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#5F7285" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">transaction.</text>
+<circle cx="816" cy="717" r="3.5" fill="#8FA1B0"/>
+<text x="832" y="722" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Joins, ranges, aggregates in the same query</text>
+<circle cx="816" cy="745" r="3.5" fill="#8FA1B0"/>
+<text x="832" y="750" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Transactional guarantees</text>
+<circle cx="816" cy="773" r="3.5" fill="#8FA1B0"/>
+<text x="832" y="778" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">You own index tuning and instance sizing</text>
+<circle cx="816" cy="801" r="3.5" fill="#8FA1B0"/>
+<text x="832" y="806" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">A ceiling you eventually meet</text>
+<rect x="796" y="892" width="668" height="88" rx="10" fill="#F5F8FA"/>
+<text x="814" y="920" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="12" fill="#C97A1E" font-weight="bold" text-anchor="start" letter-spacing="1.8" font-style="normal">PRICING SHAPE</text>
+<text x="814" y="944" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#12293D" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">You pay for the instance.</text>
+<text x="814" y="968" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="16" fill="#5F7285" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Retrieval feels free until it is why you resize.</text>
+<text x="60" y="1036" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="16" fill="#5F7285" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="italic">Leanings, not walls. MemoryDB also offers vector search if the working set is already in memory. Verify every rate against the live pricing page.</text>
+</svg>

@@ -1,0 +1,265 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+  <linearGradient id="bg" x1="0.1" y1="0" x2="0.85" y2="1">
+    <stop offset="0%" stop-color="#081926"/>
+    <stop offset="48%" stop-color="#0E2839"/>
+    <stop offset="100%" stop-color="#091E2C"/>
+  </linearGradient>
+  <radialGradient id="vignette" cx="50%" cy="42%" r="78%">
+    <stop offset="55%" stop-color="#000000" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#000000" stop-opacity="0.42"/>
+  </radialGradient>
+  <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#3ACBD5" stop-opacity="0.26"/>
+    <stop offset="55%" stop-color="#3ACBD5" stop-opacity="0.07"/>
+    <stop offset="100%" stop-color="#3ACBD5" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="halo2" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#F5AE45" stop-opacity="0.24"/>
+    <stop offset="100%" stop-color="#F5AE45" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#F5AE45"/>
+    <stop offset="48%" stop-color="#3ACBD5"/>
+    <stop offset="100%" stop-color="#3ACBD5" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="amber" x1="0" y1="0" x2="1" y2="0.4">
+    <stop offset="0%" stop-color="#F5AE45"/>
+    <stop offset="100%" stop-color="#FFD08A"/>
+  </linearGradient>
+  <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+    <circle cx="1.5" cy="1.5" r="1.1" fill="#2A4959" opacity="0.5"/>
+  </pattern>
+  <marker id="tick" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#F5AE45"/>
+  </marker>
+  <marker id="tickG" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#3ACBD5" opacity="0.7"/>
+  </marker>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<rect width="1600" height="900" fill="url(#dots)" opacity="0.55"/>
+<text x="78" y="66" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15.0" fill="#7A98AB" font-weight="bold" text-anchor="start" letter-spacing="3.4" font-style="normal">AWS  ·  DATA ENGINEERING</text>
+<text x="78" y="154.0" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="78.0" font-weight="bold" fill="#FFFFFF">Your data model</text>
+<text x="78" y="242.92" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="78.0" font-weight="bold"><tspan fill="#FFFFFF">is your </tspan><tspan fill="url(#amber)">pricing model</tspan></text>
+<rect x="78" y="278.91999999999996" width="148" height="4" rx="2" fill="url(#rule)"/>
+<text x="78" y="326.91999999999996" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="24.0" fill="#B9CEDC" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">AWS just made the embedding a column.</text>
+<text x="78" y="360.91999999999996" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="24.0" fill="#B9CEDC" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">One key now sets your scope, your latency, and your bill.</text>
+<ellipse cx="1188" cy="222" rx="130" ry="107" fill="url(#halo)"/>
+<circle cx="1172.3" cy="248.6" r="3.4" fill="#B9CEDC" opacity="0.46"/>
+<circle cx="1187.6" cy="253.7" r="3.0" fill="#B9CEDC" opacity="0.46"/>
+<circle cx="1203.7" cy="191.0" r="3.0" fill="#B9CEDC" opacity="0.45"/>
+<circle cx="1167.8" cy="249.0" r="2.7" fill="#B9CEDC" opacity="0.46"/>
+<circle cx="1178.1" cy="254.9" r="2.4" fill="#B9CEDC" opacity="0.45"/>
+<circle cx="1153.7" cy="238.8" r="2.3" fill="#B9CEDC" opacity="0.46"/>
+<circle cx="1227.4" cy="208.3" r="3.4" fill="#B9CEDC" opacity="0.46"/>
+<circle cx="1212.5" cy="186.5" r="2.5" fill="#B9CEDC" opacity="0.44"/>
+<circle cx="1216.2" cy="186.1" r="2.8" fill="#B9CEDC" opacity="0.44"/>
+<circle cx="1142.4" cy="228.6" r="2.6" fill="#B9CEDC" opacity="0.45"/>
+<circle cx="1221.9" cy="188.9" r="3.1" fill="#B9CEDC" opacity="0.44"/>
+<circle cx="1145.2" cy="198.4" r="2.9" fill="#B9CEDC" opacity="0.44"/>
+<circle cx="1140.7" cy="235.6" r="3.4" fill="#B9CEDC" opacity="0.45"/>
+<circle cx="1226.1" cy="188.9" r="2.8" fill="#B9CEDC" opacity="0.43"/>
+<circle cx="1137.9" cy="223.3" r="2.7" fill="#B9CEDC" opacity="0.45"/>
+<circle cx="1234.1" cy="252.9" r="3.1" fill="#B9CEDC" opacity="0.43"/>
+<circle cx="1179.4" cy="164.3" r="3.2" fill="#B9CEDC" opacity="0.40"/>
+<circle cx="1128.2" cy="222.3" r="3.5" fill="#B9CEDC" opacity="0.43"/>
+<circle cx="1136.1" cy="191.8" r="2.6" fill="#B9CEDC" opacity="0.42"/>
+<circle cx="1185.9" cy="161.2" r="3.4" fill="#B9CEDC" opacity="0.40"/>
+<circle cx="1177.3" cy="283.5" r="3.6" fill="#B9CEDC" opacity="0.39"/>
+<circle cx="1122.3" cy="237.8" r="3.6" fill="#B9CEDC" opacity="0.42"/>
+<circle cx="1217.8" cy="284.3" r="2.4" fill="#B9CEDC" opacity="0.39"/>
+<circle cx="1254.6" cy="242.1" r="2.7" fill="#B9CEDC" opacity="0.42"/>
+<circle cx="1160.1" cy="285.9" r="3.3" fill="#B9CEDC" opacity="0.38"/>
+<circle cx="1153.4" cy="156.0" r="3.4" fill="#B9CEDC" opacity="0.38"/>
+<circle cx="1116.6" cy="194.3" r="2.3" fill="#B9CEDC" opacity="0.40"/>
+<circle cx="1164.7" cy="295.2" r="2.8" fill="#B9CEDC" opacity="0.37"/>
+<circle cx="1139.9" cy="160.4" r="3.2" fill="#B9CEDC" opacity="0.38"/>
+<circle cx="1140.8" cy="288.0" r="3.3" fill="#B9CEDC" opacity="0.37"/>
+<circle cx="1177.9" cy="304.5" r="2.9" fill="#B9CEDC" opacity="0.35"/>
+<circle cx="1143.1" cy="149.6" r="2.5" fill="#B9CEDC" opacity="0.36"/>
+<circle cx="1202.7" cy="137.7" r="2.8" fill="#B9CEDC" opacity="0.35"/>
+<circle cx="1273.6" cy="216.7" r="2.3" fill="#B9CEDC" opacity="0.40"/>
+<circle cx="1198.1" cy="136.1" r="2.6" fill="#B9CEDC" opacity="0.35"/>
+<circle cx="1219.8" cy="302.5" r="2.8" fill="#B9CEDC" opacity="0.35"/>
+<circle cx="1133.0" cy="288.5" r="3.4" fill="#B9CEDC" opacity="0.36"/>
+<circle cx="1150.6" cy="299.8" r="3.0" fill="#B9CEDC" opacity="0.35"/>
+<circle cx="1200.6" cy="307.8" r="2.8" fill="#B9CEDC" opacity="0.34"/>
+<circle cx="1276.9" cy="217.9" r="2.5" fill="#B9CEDC" opacity="0.39"/>
+<circle cx="1232.2" cy="299.2" r="2.6" fill="#B9CEDC" opacity="0.35"/>
+<circle cx="1208.7" cy="133.2" r="3.1" fill="#B9CEDC" opacity="0.34"/>
+<circle cx="1270.7" cy="183.1" r="2.8" fill="#B9CEDC" opacity="0.38"/>
+<circle cx="1125.6" cy="288.4" r="2.4" fill="#B9CEDC" opacity="0.36"/>
+<circle cx="1259.7" cy="164.0" r="3.4" fill="#B9CEDC" opacity="0.37"/>
+<circle cx="1131.5" cy="144.2" r="3.0" fill="#B9CEDC" opacity="0.34"/>
+<circle cx="1279.5" cy="254.7" r="3.6" fill="#B9CEDC" opacity="0.37"/>
+<circle cx="1206.0" cy="121.8" r="3.0" fill="#B9CEDC" opacity="0.32"/>
+<circle cx="1192.5" cy="322.9" r="3.1" fill="#B9CEDC" opacity="0.31"/>
+<circle cx="1090.0" cy="187.6" r="2.8" fill="#B9CEDC" opacity="0.36"/>
+<circle cx="1213.8" cy="118.6" r="3.1" fill="#B9CEDC" opacity="0.31"/>
+<circle cx="1085.5" cy="186.4" r="3.5" fill="#B9CEDC" opacity="0.36"/>
+<circle cx="1078.3" cy="197.4" r="3.6" fill="#B9CEDC" opacity="0.36"/>
+<circle cx="1113.9" cy="310.7" r="3.1" fill="#B9CEDC" opacity="0.31"/>
+<circle cx="1100.8" cy="143.5" r="2.8" fill="#B9CEDC" opacity="0.32"/>
+<circle cx="1224.7" cy="334.1" r="2.3" fill="#B9CEDC" opacity="0.29"/>
+<circle cx="1069.3" cy="243.5" r="3.4" fill="#B9CEDC" opacity="0.34"/>
+<circle cx="1293.9" cy="294.1" r="2.7" fill="#B9CEDC" opacity="0.31"/>
+<circle cx="1060.5" cy="198.2" r="2.7" fill="#B9CEDC" opacity="0.33"/>
+<circle cx="1310.0" cy="175.0" r="2.3" fill="#B9CEDC" opacity="0.32"/>
+<circle cx="1059.6" cy="194.1" r="2.2" fill="#B9CEDC" opacity="0.33"/>
+<circle cx="1116.4" cy="109.2" r="2.7" fill="#B9CEDC" opacity="0.27"/>
+<circle cx="1322.0" cy="241.1" r="3.6" fill="#B9CEDC" opacity="0.33"/>
+<circle cx="1255.1" cy="104.0" r="3.2" fill="#B9CEDC" opacity="0.26"/>
+<circle cx="1285.6" cy="318.0" r="3.2" fill="#B9CEDC" opacity="0.28"/>
+<circle cx="1326.3" cy="217.7" r="3.1" fill="#B9CEDC" opacity="0.32"/>
+<circle cx="1163.8" cy="359.2" r="2.6" fill="#B9CEDC" opacity="0.24"/>
+<circle cx="1248.2" cy="95.3" r="2.4" fill="#B9CEDC" opacity="0.25"/>
+<circle cx="1048.9" cy="242.0" r="3.0" fill="#B9CEDC" opacity="0.32"/>
+<circle cx="1319.7" cy="291.8" r="2.3" fill="#B9CEDC" opacity="0.28"/>
+<circle cx="1290.6" cy="331.6" r="3.0" fill="#B9CEDC" opacity="0.25"/>
+<circle cx="1043.3" cy="182.2" r="2.9" fill="#B9CEDC" opacity="0.30"/>
+<circle cx="1056.8" cy="295.7" r="3.0" fill="#B9CEDC" opacity="0.28"/>
+<circle cx="1122.8" cy="359.1" r="2.4" fill="#B9CEDC" opacity="0.23"/>
+<circle cx="1100.9" cy="95.2" r="2.3" fill="#B9CEDC" opacity="0.23"/>
+<circle cx="1298.1" cy="332.0" r="2.9" fill="#B9CEDC" opacity="0.25"/>
+<circle cx="1114.5" cy="364.7" r="2.4" fill="#B9CEDC" opacity="0.21"/>
+<circle cx="1055.3" cy="314.5" r="3.1" fill="#B9CEDC" opacity="0.25"/>
+<circle cx="1279.6" cy="356.1" r="2.6" fill="#B9CEDC" opacity="0.22"/>
+<circle cx="1282.3" cy="354.9" r="3.1" fill="#B9CEDC" opacity="0.22"/>
+<circle cx="1074.2" cy="342.1" r="3.3" fill="#B9CEDC" opacity="0.23"/>
+<circle cx="1351.3" cy="262.2" r="3.0" fill="#B9CEDC" opacity="0.27"/>
+<circle cx="1022.5" cy="251.0" r="2.9" fill="#B9CEDC" opacity="0.28"/>
+<circle cx="1024.8" cy="177.7" r="2.5" fill="#B9CEDC" opacity="0.27"/>
+<circle cx="1356.2" cy="247.4" r="2.7" fill="#B9CEDC" opacity="0.27"/>
+<circle cx="1020.0" cy="247.5" r="3.6" fill="#B9CEDC" opacity="0.27"/>
+<circle cx="1342.3" cy="298.0" r="2.6" fill="#B9CEDC" opacity="0.25"/>
+<circle cx="1015.5" cy="219.8" r="2.6" fill="#B9CEDC" opacity="0.27"/>
+<circle cx="1018.5" cy="173.0" r="2.9" fill="#B9CEDC" opacity="0.26"/>
+<circle cx="1023.1" cy="290.2" r="3.0" fill="#B9CEDC" opacity="0.25"/>
+<circle cx="1359.5" cy="164.4" r="3.3" fill="#B9CEDC" opacity="0.25"/>
+<circle cx="1008.0" cy="194.9" r="2.6" fill="#B9CEDC" opacity="0.26"/>
+<circle cx="1364.5" cy="171.3" r="3.5" fill="#B9CEDC" opacity="0.25"/>
+<circle cx="1007.8" cy="189.6" r="2.2" fill="#B9CEDC" opacity="0.25"/>
+<circle cx="1012.1" cy="151.1" r="3.3" fill="#B9CEDC" opacity="0.23"/>
+<circle cx="991.4" cy="190.0" r="3.0" fill="#B9CEDC" opacity="0.23"/>
+<circle cx="978.0" cy="193.8" r="3.5" fill="#B9CEDC" opacity="0.21"/>
+<line x1="1188.4" y1="221.6" x2="1179.4" y2="227.1" stroke="#3ACBD5" stroke-width="1.3" opacity="0.5"/>
+<circle cx="1179.4" cy="227.1" r="4.4" fill="#3ACBD5" opacity="0.92"/>
+<line x1="1188.4" y1="221.6" x2="1203.6" y2="215.6" stroke="#3ACBD5" stroke-width="1.3" opacity="0.5"/>
+<circle cx="1203.6" cy="215.6" r="4.4" fill="#3ACBD5" opacity="0.92"/>
+<line x1="1188.4" y1="221.6" x2="1207.5" y2="222.9" stroke="#3ACBD5" stroke-width="1.3" opacity="0.5"/>
+<circle cx="1207.5" cy="222.9" r="4.4" fill="#3ACBD5" opacity="0.92"/>
+<line x1="1188.4" y1="221.6" x2="1210.5" y2="232.4" stroke="#3ACBD5" stroke-width="1.3" opacity="0.5"/>
+<circle cx="1210.5" cy="232.4" r="4.4" fill="#3ACBD5" opacity="0.92"/>
+<line x1="1188.4" y1="221.6" x2="1189.8" y2="247.6" stroke="#3ACBD5" stroke-width="1.3" opacity="0.5"/>
+<circle cx="1189.8" cy="247.6" r="4.4" fill="#3ACBD5" opacity="0.92"/>
+<line x1="1188.4" y1="221.6" x2="1206.0" y2="245.0" stroke="#3ACBD5" stroke-width="1.3" opacity="0.5"/>
+<circle cx="1206.0" cy="245.0" r="4.4" fill="#3ACBD5" opacity="0.92"/>
+<line x1="1188.4" y1="221.6" x2="1165.7" y2="241.4" stroke="#3ACBD5" stroke-width="1.3" opacity="0.5"/>
+<circle cx="1165.7" cy="241.4" r="4.4" fill="#3ACBD5" opacity="0.92"/>
+<circle cx="1188.4" cy="221.6" r="14" fill="none" stroke="#F5AE45" stroke-width="2" opacity="0.5"/>
+<circle cx="1188.4" cy="221.6" r="7.5" fill="#F5AE45"/>
+<text x="1180.0" y="446.0" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="13.0" fill="#7A98AB" font-weight="bold" text-anchor="middle" letter-spacing="2.4" font-style="normal">THE SAME NUMBERS, IN VECTOR SPACE</text>
+<line x1="1180.0" y1="460.0" x2="1180.0" y2="498.0" stroke="#3ACBD5" stroke-width="1.6" opacity="0.55" stroke-dasharray="4 5" marker-end="url(#tickG)"/>
+<text x="78" y="484.0" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="13.0" fill="#7A98AB" font-weight="bold" text-anchor="start" letter-spacing="2.6" font-style="normal">ONE DYNAMODB ITEM</text>
+<ellipse cx="167.0" cy="572.0" rx="178" ry="121.6" fill="url(#halo2)"/>
+<rect x="78" y="508" width="178" height="128" rx="9" fill="#1E3D50" stroke="#F5AE45" stroke-width="2.6"/>
+<text x="167.0" y="567.0" font-family="DejaVu Sans Mono, monospace" font-size="17.0" fill="#F5AE45" font-weight="bold" text-anchor="middle" letter-spacing="0" font-style="normal">tenant</text>
+<text x="167.0" y="594.0" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="13.0" fill="#F5AE45" font-weight="normal" text-anchor="middle" letter-spacing="0" font-style="italic">partition key</text>
+<rect x="268" y="508" width="178" height="128" rx="9" fill="#15303F" stroke="#2A4959" stroke-width="1.5"/>
+<text x="357.0" y="578.0" font-family="DejaVu Sans Mono, monospace" font-size="17.0" fill="#9DBACB" font-weight="bold" text-anchor="middle" letter-spacing="0" font-style="normal">docId</text>
+<rect x="458" y="508" width="178" height="128" rx="9" fill="#15303F" stroke="#2A4959" stroke-width="1.5"/>
+<text x="547.0" y="578.0" font-family="DejaVu Sans Mono, monospace" font-size="17.0" fill="#9DBACB" font-weight="bold" text-anchor="middle" letter-spacing="0" font-style="normal">category</text>
+<rect x="648" y="508" width="178" height="128" rx="9" fill="#15303F" stroke="#2A4959" stroke-width="1.5"/>
+<text x="737.0" y="578.0" font-family="DejaVu Sans Mono, monospace" font-size="17.0" fill="#9DBACB" font-weight="bold" text-anchor="middle" letter-spacing="0" font-style="normal">price</text>
+<ellipse cx="1180.0" cy="572.0" rx="383.04" ry="134.4" fill="url(#halo)"/>
+<rect x="838" y="508" width="684" height="128" rx="9" fill="#15303F" stroke="#3ACBD5" stroke-width="2"/>
+<rect x="856.0" y="547.0" width="6.9" height="28.0" rx="1.5" fill="#3ACBD5" opacity="0.61"/>
+<rect x="867.6" y="537.3" width="6.9" height="47.5" rx="1.5" fill="#3ACBD5" opacity="0.77"/>
+<rect x="879.1" y="531.3" width="6.9" height="59.5" rx="1.5" fill="#3ACBD5" opacity="0.86"/>
+<rect x="890.7" y="528.1" width="6.9" height="65.8" rx="1.5" fill="#3ACBD5" opacity="0.91"/>
+<rect x="902.3" y="535.1" width="6.9" height="51.7" rx="1.5" fill="#3ACBD5" opacity="0.80"/>
+<rect x="913.9" y="540.0" width="6.9" height="42.0" rx="1.5" fill="#3ACBD5" opacity="0.72"/>
+<rect x="925.4" y="558.2" width="6.9" height="5.6" rx="1.5" fill="#3ACBD5" opacity="0.43"/>
+<rect x="937.0" y="555.7" width="6.9" height="10.6" rx="1.5" fill="#3ACBD5" opacity="0.47"/>
+<rect x="948.6" y="556.4" width="6.9" height="9.2" rx="1.5" fill="#3ACBD5" opacity="0.45"/>
+<rect x="960.1" y="548.8" width="6.9" height="24.3" rx="1.5" fill="#3ACBD5" opacity="0.58"/>
+<rect x="971.7" y="554.0" width="6.9" height="13.9" rx="1.5" fill="#3ACBD5" opacity="0.49"/>
+<rect x="983.3" y="546.0" width="6.9" height="30.1" rx="1.5" fill="#3ACBD5" opacity="0.62"/>
+<rect x="994.9" y="557.1" width="6.9" height="7.8" rx="1.5" fill="#3ACBD5" opacity="0.44"/>
+<rect x="1006.4" y="558.2" width="6.9" height="5.6" rx="1.5" fill="#3ACBD5" opacity="0.43"/>
+<rect x="1018.0" y="557.3" width="6.9" height="7.3" rx="1.5" fill="#3ACBD5" opacity="0.44"/>
+<rect x="1029.6" y="558.7" width="6.9" height="4.5" rx="1.5" fill="#3ACBD5" opacity="0.42"/>
+<rect x="1041.1" y="549.2" width="6.9" height="23.6" rx="1.5" fill="#3ACBD5" opacity="0.57"/>
+<rect x="1052.7" y="545.3" width="6.9" height="31.5" rx="1.5" fill="#3ACBD5" opacity="0.64"/>
+<rect x="1064.3" y="539.3" width="6.9" height="43.3" rx="1.5" fill="#3ACBD5" opacity="0.73"/>
+<rect x="1075.9" y="544.9" width="6.9" height="32.3" rx="1.5" fill="#3ACBD5" opacity="0.64"/>
+<rect x="1087.4" y="542.1" width="6.9" height="37.9" rx="1.5" fill="#3ACBD5" opacity="0.69"/>
+<rect x="1099.0" y="536.7" width="6.9" height="48.6" rx="1.5" fill="#3ACBD5" opacity="0.77"/>
+<rect x="1110.6" y="554.8" width="6.9" height="12.4" rx="1.5" fill="#3ACBD5" opacity="0.48"/>
+<rect x="1122.1" y="554.6" width="6.9" height="12.8" rx="1.5" fill="#3ACBD5" opacity="0.48"/>
+<rect x="1133.7" y="550.0" width="6.9" height="22.0" rx="1.5" fill="#3ACBD5" opacity="0.56"/>
+<rect x="1145.3" y="550.3" width="6.9" height="21.3" rx="1.5" fill="#3ACBD5" opacity="0.55"/>
+<rect x="1156.9" y="549.0" width="6.9" height="24.0" rx="1.5" fill="#3ACBD5" opacity="0.57"/>
+<rect x="1168.4" y="536.4" width="6.9" height="49.1" rx="1.5" fill="#3ACBD5" opacity="0.78"/>
+<rect x="1180.0" y="551.5" width="6.9" height="19.1" rx="1.5" fill="#3ACBD5" opacity="0.53"/>
+<rect x="1191.6" y="557.7" width="6.9" height="6.6" rx="1.5" fill="#3ACBD5" opacity="0.43"/>
+<rect x="1203.1" y="551.5" width="6.9" height="19.0" rx="1.5" fill="#3ACBD5" opacity="0.53"/>
+<rect x="1214.7" y="556.6" width="6.9" height="8.9" rx="1.5" fill="#3ACBD5" opacity="0.45"/>
+<rect x="1226.3" y="556.5" width="6.9" height="9.1" rx="1.5" fill="#3ACBD5" opacity="0.45"/>
+<rect x="1237.9" y="551.3" width="6.9" height="19.4" rx="1.5" fill="#3ACBD5" opacity="0.54"/>
+<rect x="1249.4" y="552.1" width="6.9" height="17.8" rx="1.5" fill="#3ACBD5" opacity="0.52"/>
+<rect x="1261.0" y="543.9" width="6.9" height="34.2" rx="1.5" fill="#3ACBD5" opacity="0.66"/>
+<rect x="1272.6" y="547.3" width="6.9" height="27.4" rx="1.5" fill="#3ACBD5" opacity="0.60"/>
+<rect x="1284.1" y="535.5" width="6.9" height="51.1" rx="1.5" fill="#3ACBD5" opacity="0.79"/>
+<rect x="1295.7" y="543.5" width="6.9" height="35.0" rx="1.5" fill="#3ACBD5" opacity="0.66"/>
+<rect x="1307.3" y="547.1" width="6.9" height="27.8" rx="1.5" fill="#3ACBD5" opacity="0.61"/>
+<rect x="1318.9" y="558.3" width="6.9" height="5.3" rx="1.5" fill="#3ACBD5" opacity="0.42"/>
+<rect x="1330.4" y="544.4" width="6.9" height="33.1" rx="1.5" fill="#3ACBD5" opacity="0.65"/>
+<rect x="1342.0" y="538.0" width="6.9" height="46.0" rx="1.5" fill="#3ACBD5" opacity="0.75"/>
+<rect x="1353.6" y="531.7" width="6.9" height="58.6" rx="1.5" fill="#3ACBD5" opacity="0.86"/>
+<rect x="1365.1" y="532.7" width="6.9" height="56.5" rx="1.5" fill="#3ACBD5" opacity="0.84"/>
+<rect x="1376.7" y="536.7" width="6.9" height="48.6" rx="1.5" fill="#3ACBD5" opacity="0.77"/>
+<rect x="1388.3" y="547.8" width="6.9" height="26.5" rx="1.5" fill="#3ACBD5" opacity="0.59"/>
+<rect x="1399.9" y="559.5" width="6.9" height="3.0" rx="1.5" fill="#3ACBD5" opacity="0.40"/>
+<rect x="1411.4" y="555.2" width="6.9" height="11.5" rx="1.5" fill="#3ACBD5" opacity="0.47"/>
+<rect x="1423.0" y="554.7" width="6.9" height="12.6" rx="1.5" fill="#3ACBD5" opacity="0.48"/>
+<rect x="1434.6" y="559.5" width="6.9" height="3.0" rx="1.5" fill="#3ACBD5" opacity="0.40"/>
+<rect x="1446.1" y="554.6" width="6.9" height="12.8" rx="1.5" fill="#3ACBD5" opacity="0.48"/>
+<rect x="1457.7" y="557.2" width="6.9" height="7.6" rx="1.5" fill="#3ACBD5" opacity="0.44"/>
+<rect x="1469.3" y="548.0" width="6.9" height="26.0" rx="1.5" fill="#3ACBD5" opacity="0.59"/>
+<rect x="1480.9" y="544.9" width="6.9" height="32.2" rx="1.5" fill="#3ACBD5" opacity="0.64"/>
+<rect x="1492.4" y="551.1" width="6.9" height="19.9" rx="1.5" fill="#3ACBD5" opacity="0.54"/>
+<text x="856.0" y="621.0" font-family="DejaVu Sans Mono, monospace" font-size="15.0" fill="#3ACBD5" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">embedding</text>
+<path d="M 167.0 644.0 L 167.0 660.0 L 311.33333333333337 660.0 L 311.33333333333337 678.0" fill="none" stroke="#F5AE45" stroke-width="2.0" opacity="0.75" marker-end="url(#tick)"/>
+<rect x="78.0" y="686" width="466.6666666666667" height="100" rx="10" fill="#0F2A3B" stroke="#2A4959" stroke-width="1.5"/>
+<rect x="78.0" y="686" width="466.6666666666667" height="3" rx="1.5" fill="#F5AE45" opacity="0.9"/>
+<text x="104.0" y="728.0" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="25.0" fill="#FFFFFF" font-weight="bold" text-anchor="start" letter-spacing="1.6" font-style="normal">SCOPE</text>
+<text x="104.0" y="756.0" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="16.0" fill="#7A98AB" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">one partition key value per search</text>
+<rect x="452.7" y="727.4" width="9.4" height="21.2" rx="2" fill="#2A4959" opacity="0.75"/>
+<rect x="465.6" y="727.4" width="9.4" height="21.2" rx="2" fill="#F5AE45" opacity="1"/>
+<rect x="478.6" y="727.4" width="9.4" height="21.2" rx="2" fill="#2A4959" opacity="0.75"/>
+<rect x="491.6" y="727.4" width="9.4" height="21.2" rx="2" fill="#2A4959" opacity="0.75"/>
+<rect x="504.6" y="727.4" width="9.4" height="21.2" rx="2" fill="#2A4959" opacity="0.75"/>
+<path d="M 167.0 644.0 L 167.0 660.0 L 800.0000000000001 660.0 L 800.0000000000001 678.0" fill="none" stroke="#F5AE45" stroke-width="2.0" opacity="0.75" marker-end="url(#tick)"/>
+<rect x="566.6666666666667" y="686" width="466.6666666666667" height="100" rx="10" fill="#0F2A3B" stroke="#2A4959" stroke-width="1.5"/>
+<rect x="566.6666666666667" y="686" width="466.6666666666667" height="3" rx="1.5" fill="#F5AE45" opacity="0.9"/>
+<text x="592.6666666666667" y="728.0" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="25.0" fill="#FFFFFF" font-weight="bold" text-anchor="start" letter-spacing="1.6" font-style="normal">LATENCY</text>
+<text x="592.6666666666667" y="756.0" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="16.0" fill="#7A98AB" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">predictable because it is scoped</text>
+<rect x="941.3333333333335" y="735.6" width="63.7" height="4.7" rx="2" fill="#2A4959"/>
+<circle cx="950.8" cy="738.0" r="7.1" fill="#F5AE45"/>
+<path d="M 167.0 644.0 L 167.0 660.0 L 1288.6666666666667 660.0 L 1288.6666666666667 678.0" fill="none" stroke="#F5AE45" stroke-width="2.0" opacity="0.75" marker-end="url(#tick)"/>
+<rect x="1055.3333333333335" y="686" width="466.6666666666667" height="100" rx="10" fill="#0F2A3B" stroke="#2A4959" stroke-width="1.5"/>
+<rect x="1055.3333333333335" y="686" width="466.6666666666667" height="3" rx="1.5" fill="#F5AE45" opacity="0.9"/>
+<text x="1081.3333333333335" y="728.0" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="25.0" fill="#FFFFFF" font-weight="bold" text-anchor="start" letter-spacing="1.6" font-style="normal">COST</text>
+<text x="1081.3333333333335" y="756.0" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="16.0" fill="#7A98AB" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">you pay for the bytes it touches</text>
+<rect x="1430.0" y="740.4" width="9.4" height="9.4" rx="2" fill="#F5AE45" opacity="0.42"/>
+<rect x="1444.2" y="734.5" width="9.4" height="15.3" rx="2" fill="#F5AE45" opacity="0.61"/>
+<rect x="1458.3" y="727.4" width="9.4" height="22.4" rx="2" fill="#F5AE45" opacity="0.80"/>
+<rect x="1472.5" y="719.1" width="9.4" height="30.7" rx="2" fill="#F5AE45" opacity="0.99"/>
+<text x="78" y="866.0" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="13.0" fill="#7A98AB" font-weight="bold" text-anchor="start" letter-spacing="2.4" font-style="normal">DYNAMODB  ·  S3 VECTORS  ·  OPENSEARCH  ·  PGVECTOR</text>
+<rect width="1600" height="900" fill="url(#vignette)"/>
+<rect x="0" y="895" width="1600" height="5" fill="url(#rule)"/>
+</svg>

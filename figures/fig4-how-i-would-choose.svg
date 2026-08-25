@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1020" viewBox="0 0 1400 1020">
+<rect width="1400" height="1020" fill="#FFFFFF"/>
+<defs>
+<marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5F7285"/></marker>
+<marker id="headTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0E8F9C"/></marker>
+<marker id="headRust" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#B14B33"/></marker>
+<marker id="headAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#C97A1E"/></marker>
+</defs>
+<text x="60" y="56" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="36" fill="#12293D" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">How I would choose</text>
+<text x="60" y="88" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="19" fill="#5F7285" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Answer in order and stop at the first yes</text>
+<rect x="60" y="140" width="700" height="130" rx="12" fill="#F5F8FA" stroke="#D3DCE3" stroke-width="2"/>
+<text x="88" y="192" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Does retrieval quality depend on literal term matching,</text>
+<text x="88" y="219" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">range filters, or aggregations as much as on semantics?</text>
+<line x1="770" y1="205.0" x2="852" y2="205.0" stroke="#0E8F9C" stroke-width="2.5" marker-end="url(#headTeal)"/>
+<text x="811" y="193.0" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15" fill="#0E8F9C" font-weight="bold" text-anchor="middle" letter-spacing="0" font-style="normal">yes</text>
+<rect x="860" y="164" width="480" height="82" rx="10" fill="#E6F4F5" stroke="#0E8F9C" stroke-width="2.5"/>
+<text x="1100" y="213.0" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="21" fill="#12293D" font-weight="bold" text-anchor="middle" letter-spacing="0" font-style="normal">OpenSearch Service</text>
+<line x1="410.0" y1="276" x2="410.0" y2="310" stroke="#5F7285" stroke-width="2.5" marker-end="url(#head)"/>
+<text x="426.0" y="302" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15" fill="#5F7285" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">no</text>
+<rect x="60" y="318" width="700" height="130" rx="12" fill="#F5F8FA" stroke="#D3DCE3" stroke-width="2"/>
+<text x="88" y="370" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Does the answer need to be joined to relational data</text>
+<text x="88" y="397" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">inside a single transaction?</text>
+<line x1="770" y1="383.0" x2="852" y2="383.0" stroke="#0E8F9C" stroke-width="2.5" marker-end="url(#headTeal)"/>
+<text x="811" y="371.0" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15" fill="#0E8F9C" font-weight="bold" text-anchor="middle" letter-spacing="0" font-style="normal">yes</text>
+<rect x="860" y="342" width="480" height="82" rx="10" fill="#E6F4F5" stroke="#0E8F9C" stroke-width="2.5"/>
+<text x="1100" y="391.0" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="21" fill="#12293D" font-weight="bold" text-anchor="middle" letter-spacing="0" font-style="normal">Aurora or RDS with pgvector</text>
+<line x1="410.0" y1="454" x2="410.0" y2="488" stroke="#5F7285" stroke-width="2.5" marker-end="url(#head)"/>
+<text x="426.0" y="480" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15" fill="#5F7285" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">no</text>
+<rect x="60" y="496" width="700" height="130" rx="12" fill="#F5F8FA" stroke="#D3DCE3" stroke-width="2"/>
+<text x="88" y="548" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Is the index very large, the query volume modest,</text>
+<text x="88" y="575" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">and is sub-second latency acceptable?</text>
+<line x1="770" y1="561.0" x2="852" y2="561.0" stroke="#0E8F9C" stroke-width="2.5" marker-end="url(#headTeal)"/>
+<text x="811" y="549.0" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15" fill="#0E8F9C" font-weight="bold" text-anchor="middle" letter-spacing="0" font-style="normal">yes</text>
+<rect x="860" y="520" width="480" height="82" rx="10" fill="#E6F4F5" stroke="#0E8F9C" stroke-width="2.5"/>
+<text x="1100" y="569.0" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="21" fill="#12293D" font-weight="bold" text-anchor="middle" letter-spacing="0" font-style="normal">S3 Vectors</text>
+<line x1="410.0" y1="632" x2="410.0" y2="666" stroke="#5F7285" stroke-width="2.5" marker-end="url(#head)"/>
+<text x="426.0" y="658" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15" fill="#5F7285" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">no</text>
+<rect x="60" y="674" width="700" height="130" rx="12" fill="#F5F8FA" stroke="#D3DCE3" stroke-width="2"/>
+<text x="88" y="726" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Does the operational data already live in DynamoDB,</text>
+<text x="88" y="753" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17.5" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">and is the read on a latency-sensitive path?</text>
+<line x1="770" y1="739.0" x2="852" y2="739.0" stroke="#0E8F9C" stroke-width="2.5" marker-end="url(#headTeal)"/>
+<text x="811" y="727.0" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15" fill="#0E8F9C" font-weight="bold" text-anchor="middle" letter-spacing="0" font-style="normal">yes</text>
+<rect x="860" y="698" width="480" height="82" rx="10" fill="#E6F4F5" stroke="#0E8F9C" stroke-width="2.5"/>
+<text x="1100" y="747.0" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="21" fill="#12293D" font-weight="bold" text-anchor="middle" letter-spacing="0" font-style="normal">DynamoDB vector search</text>
+<rect x="60" y="862" width="1280" height="96" rx="10" fill="#FCF2E4" stroke="#C97A1E" stroke-width="1.5"/>
+<text x="84" y="898" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#C97A1E" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">Whichever branch you land on</text>
+<text x="84" y="926" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="16" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">You still own the refresh contract. Embeddings are derived data. Decide, in writing, when a changed source row invalidates its vector.</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#FFFFFF"/>
+<defs>
+<marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5F7285"/></marker>
+<marker id="headTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0E8F9C"/></marker>
+<marker id="headRust" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#B14B33"/></marker>
+<marker id="headAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#C97A1E"/></marker>
+</defs>
+<text x="60" y="56" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="36" fill="#12293D" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">The pipeline that disappears</text>
+<text x="60" y="88" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="19" fill="#5F7285" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">Adding similarity search to data that already lives in DynamoDB</text>
+<text x="60" y="152" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15" fill="#B14B33" font-weight="bold" text-anchor="start" letter-spacing="2.5" font-style="normal">BEFORE</text>
+<line x1="150" y1="146" x2="1540" y2="146" stroke="#D3DCE3" stroke-width="1.5"/>
+<rect x="60" y="190" width="250" height="104" rx="10" fill="#F5F8FA" stroke="#D3DCE3" stroke-width="2"/>
+<text x="185.0" y="240" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="20" fill="#12293D" font-weight="bold" text-anchor="middle" letter-spacing="0" font-style="normal">Application</text>
+<text x="185.0" y="266" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15" fill="#8FA1B0" font-weight="normal" text-anchor="middle" letter-spacing="0" font-style="normal">writes and reads</text>
+<rect x="400" y="190" width="250" height="104" rx="10" fill="#FFFFFF" stroke="#12293D" stroke-width="2"/>
+<text x="525.0" y="234" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="20" fill="#12293D" font-weight="bold" text-anchor="middle" letter-spacing="0" font-style="normal">DynamoDB</text>
+<text x="525.0" y="262" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="16" fill="#5F7285" font-weight="normal" text-anchor="middle" letter-spacing="0" font-style="normal">operational data</text>
+<rect x="740" y="190" width="250" height="104" rx="10" fill="#FBEDE9" stroke="#B14B33" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="865.0" y="230" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="20" fill="#B14B33" font-weight="bold" text-anchor="middle" letter-spacing="0" font-style="normal">Sync pipeline</text>
+<text x="865.0" y="256" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="14" fill="#B14B33" font-weight="normal" text-anchor="middle" letter-spacing="0" font-style="normal">CDC, ETL, or Lambda</text>
+<text x="865.0" y="275" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="14" fill="#B14B33" font-weight="normal" text-anchor="middle" letter-spacing="0" font-style="normal">keeping two copies aligned</text>
+<rect x="1080" y="190" width="250" height="104" rx="10" fill="#FBEDE9" stroke="#B14B33" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="1205.0" y="230" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="20" fill="#B14B33" font-weight="bold" text-anchor="middle" letter-spacing="0" font-style="normal">Vector database</text>
+<text x="1205.0" y="256" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="14" fill="#B14B33" font-weight="normal" text-anchor="middle" letter-spacing="0" font-style="normal">separate service,</text>
+<text x="1205.0" y="275" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="14" fill="#B14B33" font-weight="normal" text-anchor="middle" letter-spacing="0" font-style="normal">separate scaling story</text>
+<line x1="318" y1="242.0" x2="388" y2="242.0" stroke="#5F7285" stroke-width="2.5" marker-end="url(#head)"/>
+<line x1="658" y1="242.0" x2="728" y2="242.0" stroke="#B14B33" stroke-width="2.5" marker-end="url(#headRust)"/>
+<line x1="998" y1="242.0" x2="1068" y2="242.0" stroke="#B14B33" stroke-width="2.5" marker-end="url(#headRust)"/>
+<path d="M 1205.0 304 L 1205.0 356 L 185.0 356 L 185.0 308" fill="none" stroke="#B14B33" stroke-width="2.5" marker-end="url(#headRust)"/>
+<text x="695.0" y="380" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="16" fill="#B14B33" font-weight="normal" text-anchor="middle" letter-spacing="0" font-style="italic">two round trips, two consistency models</text>
+<rect x="60" y="400" width="1480" height="92" rx="8" fill="#FBEDE9" stroke="#B14B33" stroke-width="1.5"/>
+<text x="84" y="436" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#B14B33" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">What this costs you</text>
+<text x="84" y="464" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15" fill="#B14B33" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">A second service to run and pay for  •  data movement charges  •  a sync lag that makes the embedding older than the row it describes  •  two IAM stories  •  one more thing on call</text>
+<text x="60" y="596" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15" fill="#0E8F9C" font-weight="bold" text-anchor="start" letter-spacing="2.5" font-style="normal">AFTER</text>
+<line x1="140" y1="590" x2="1540" y2="590" stroke="#D3DCE3" stroke-width="1.5"/>
+<rect x="60" y="634" width="250" height="118" rx="10" fill="#F5F8FA" stroke="#D3DCE3" stroke-width="2"/>
+<text x="185.0" y="690" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="20" fill="#12293D" font-weight="bold" text-anchor="middle" letter-spacing="0" font-style="normal">Application</text>
+<text x="185.0" y="716" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15" fill="#8FA1B0" font-weight="normal" text-anchor="middle" letter-spacing="0" font-style="normal">writes and reads</text>
+<rect x="520" y="634" width="700" height="118" rx="10" fill="#E6F4F5" stroke="#0E8F9C" stroke-width="2.5"/>
+<text x="870.0" y="674" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="22" fill="#12293D" font-weight="bold" text-anchor="middle" letter-spacing="0" font-style="normal">DynamoDB</text>
+<text x="870.0" y="704" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="16" fill="#12293D" font-weight="normal" text-anchor="middle" letter-spacing="0" font-style="normal">operational attributes  +  vector index on the same item</text>
+<text x="870.0" y="730" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="14" fill="#0E8F9C" font-weight="normal" text-anchor="middle" letter-spacing="0" font-style="normal">embeddings stored in the existing List type, no schema change</text>
+<line x1="318" y1="674" x2="508" y2="674" stroke="#0E8F9C" stroke-width="2.5" marker-end="url(#headTeal)"/>
+<text x="415.0" y="660" font-family="DejaVu Sans Mono, monospace" font-size="14" fill="#0E8F9C" font-weight="bold" text-anchor="middle" letter-spacing="0" font-style="normal">SearchVectors</text>
+<line x1="508" y1="722" x2="318" y2="722" stroke="#0E8F9C" stroke-width="2.5" marker-end="url(#headTeal)"/>
+<text x="415.0" y="746" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="14" fill="#0E8F9C" font-weight="normal" text-anchor="middle" letter-spacing="0" font-style="normal">one response</text>
+<rect x="1280" y="634" width="260" height="118" rx="10" fill="#FFFFFF" stroke="#D3DCE3" stroke-width="2"/>
+<text x="1300" y="668" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15" fill="#5F7285" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">Still separate:</text>
+<text x="1300" y="694" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="14" fill="#5F7285" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">the embedding model</text>
+<text x="1300" y="714" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="14" fill="#5F7285" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">(Bedrock, Cohere,</text>
+<text x="1300" y="734" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="14" fill="#5F7285" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">OpenAI, your own)</text>
+<rect x="60" y="796" width="1480" height="74" rx="8" fill="#E6F4F5" stroke="#0E8F9C" stroke-width="1.5"/>
+<text x="84" y="828" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#0E8F9C" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">What you actually gained</text>
+<text x="84" y="854" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15" fill="#12293D" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">One table  •  one IAM boundary  •  one bill  •  no sync lag  •  and the deletion of a pipeline you were never paid to maintain</text>
+</svg>
