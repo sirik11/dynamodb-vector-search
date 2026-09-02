@@ -20,11 +20,11 @@ One detail to get right before you write a threshold anywhere, because the direc
 
 ## The pipeline you get to delete
 
-![Before and after architecture diagram. Before: an application reads and writes to DynamoDB, a sync pipeline built from CDC, ETL, or Lambda copies data into a separate vector database, and results return to the application across two round trips, with annotations noting a second service to pay for, data movement charges, a sync lag, two IAM stories, and one more thing on call. After: the application calls SearchVectors against a single DynamoDB table holding operational attributes and a vector index on the same item, with the embedding model as the only remaining separate component.](../figures/fig1-pipeline-that-disappears.png)
+![Before and after architecture diagram. Before: an application reads and writes to DynamoDB, a sync pipeline built from CDC, ETL, or Lambda copies data into a separate vector database, and results return to the application across two round trips, with annotations noting a second service to pay for, data movement charges, a sync lag, two sets of IAM permissions, and one more thing on call. After: the application calls SearchVectors against a single DynamoDB table holding operational attributes and a vector index on the same item, with the embedding model as the only remaining separate component.](../figures/fig1-pipeline-that-disappears.png)
 
 Before this, if your operational data lived in DynamoDB and you wanted semantic retrieval over it, you copied that data into a dedicated vector store and maintained a synchronization pipeline between the two. AWS says this plainly in the launch post. It is worth reading the full bill for that pipeline rather than nodding past it.
 
-It costs a service to run. It costs data movement. It costs a second IAM story and a second failure domain. It puts one more thing on call.
+It costs a service to run. It costs data movement. It costs a second set of IAM permissions and a second failure domain. It puts one more thing on call.
 
 And it introduces a lag, which is the line item people underestimate, because that lag means the embedding always describes a slightly older version of the row than the one your application just read. Most stale-retrieval behavior I have seen traces to that gap rather than to anything the model did.
 

@@ -31,7 +31,7 @@
 <text x="695.0" y="380" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="16" fill="#B14B33" font-weight="normal" text-anchor="middle" letter-spacing="0" font-style="italic">two round trips, two consistency models</text>
 <rect x="60" y="400" width="1480" height="92" rx="8" fill="#FBEDE9" stroke="#B14B33" stroke-width="1.5"/>
 <text x="84" y="436" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="17" fill="#B14B33" font-weight="bold" text-anchor="start" letter-spacing="0" font-style="normal">What this costs you</text>
-<text x="84" y="464" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15" fill="#B14B33" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">A second service to run and pay for  •  data movement charges  •  a sync lag that makes the embedding older than the row it describes  •  two IAM stories  •  one more thing on call</text>
+<text x="84" y="464" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15" fill="#B14B33" font-weight="normal" text-anchor="start" letter-spacing="0" font-style="normal">A second service to run and pay for  •  data movement charges  •  a sync lag that makes the embedding older than the row it describes  •  two sets of IAM permissions  •  one more thing on call</text>
 <text x="60" y="596" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="15" fill="#0E8F9C" font-weight="bold" text-anchor="start" letter-spacing="2.5" font-style="normal">AFTER</text>
 <line x1="140" y1="590" x2="1540" y2="590" stroke="#D3DCE3" stroke-width="1.5"/>
 <rect x="60" y="634" width="250" height="118" rx="10" fill="#F5F8FA" stroke="#D3DCE3" stroke-width="2"/>
@@ -40,7 +40,7 @@
 <rect x="520" y="634" width="700" height="118" rx="10" fill="#E6F4F5" stroke="#0E8F9C" stroke-width="2.5"/>
 <text x="870.0" y="674" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="22" fill="#12293D" font-weight="bold" text-anchor="middle" letter-spacing="0" font-style="normal">DynamoDB</text>
 <text x="870.0" y="704" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="16" fill="#12293D" font-weight="normal" text-anchor="middle" letter-spacing="0" font-style="normal">operational attributes  +  vector index on the same item</text>
-<text x="870.0" y="730" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="14" fill="#0E8F9C" font-weight="normal" text-anchor="middle" letter-spacing="0" font-style="normal">embeddings stored in the existing List type, no schema change</text>
+<text x="870.0" y="730" font-family="Carlito, DejaVu Sans, Helvetica, sans-serif" font-size="14" fill="#0E8F9C" font-weight="normal" text-anchor="middle" letter-spacing="0" font-style="normal">embeddings stored on the item itself, no schema migration</text>
 <line x1="318" y1="674" x2="508" y2="674" stroke="#0E8F9C" stroke-width="2.5" marker-end="url(#headTeal)"/>
 <text x="415.0" y="660" font-family="DejaVu Sans Mono, monospace" font-size="14" fill="#0E8F9C" font-weight="bold" text-anchor="middle" letter-spacing="0" font-style="normal">SearchVectors</text>
 <line x1="508" y1="722" x2="318" y2="722" stroke="#0E8F9C" stroke-width="2.5" marker-end="url(#headTeal)"/>
