@@ -62,13 +62,13 @@ This is why I think "you do not need a vector database anymore" is the wrong tak
 
 Four more limits shape what you can build, none of which appeared in the coverage I read:
 
-**Inline filters are exact match only.** You can narrow on an attribute equaling a value. [Comparison, range, and set-membership operators](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/VectorSearch.html) are, in AWS's words, not yet available, so "semantically similar documents from the last thirty days" is not expressible in the query. The workaround is bucketing, encoding a timestamp as a day key or a price as a tier and matching the bucket exactly. It works, at the cost of granularity and a schema decision you have to make correctly before the index exists.
+**Inline filters are exact match only.** [Comparison, range, and set-membership operators](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/VectorSearch.html) are, in AWS's words, not yet available, so "semantically similar documents from the last thirty days" is not expressible in the query. The workaround is bucketing: encode a timestamp as a day key and match it exactly. It works, at the cost of granularity.
 
-**Top K caps at 100.** Comfortable for ordinary retrieval, tight for anything that does wide recall and then reranks, since 100 candidates going into a reranker is not much headroom. It also caps how far the over-fetch-and-filter workaround can carry you.
+**Top K caps at 100.** Fine for ordinary retrieval, tight if you recall wide then rerank — 100 candidates is not much headroom.
 
-**There is no lexical component.** No BM25, no scoring on literal word matches. Hybrid retrieval, which blends literal and semantic matching and frequently beats either alone on document search, is therefore not a single call. You either run a second system for the lexical half and merge in your application, or you accept semantic-only retrieval.
+**There is no lexical component.** No BM25, no scoring on literal word matches, so hybrid retrieval needs a second system for the lexical half, merged in your application.
 
-**[Responses cap at 16 MB with no pagination.](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/VectorSearch.Requirements.html)** You cannot ask for the next page. The combination that hits this is a wide projection, large items, and a high top K. If your items are big, narrow the projection or lower the top K.
+**[Responses cap at 16 MB with no pagination.](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/VectorSearch.Requirements.html)** A wide projection, large items, and a high top K is what hits it.
 
 None of this makes it a weak service. It makes it a specific one, and knowing the specifics before you commit is the entire job.
 
