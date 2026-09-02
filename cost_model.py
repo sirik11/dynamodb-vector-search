@@ -38,10 +38,11 @@ DDB_MIN_BILLED_BYTES            = 1024   # 1 KB minimum on writes and searches
 
 S3V_QUERY_PER_MILLION           = 2.50
 S3V_STORAGE_PER_GB_MONTH        = 0.06   # PLACEHOLDER, look this up
-S3V_DATA_PROCESSED_PER_GB       = 0.004  # PLACEHOLDER, tiered in reality
+S3V_DATA_PROCESSED_PER_TB       = 0.004  # PLACEHOLDER. AWS tiers this PER TB
 
 SECONDS_PER_MONTH = 30 * 24 * 3600
 GB = 1024 ** 3
+TB = 1024 ** 4
 
 
 @dataclass
@@ -96,8 +97,8 @@ def dynamodb_cost(w: Workload) -> dict:
 def s3_vectors_cost(w: Workload) -> dict:
     storage = w.index_gb * S3V_STORAGE_PER_GB_MONTH
     fixed = w.searches_per_month / 1_000_000 * S3V_QUERY_PER_MILLION
-    processed = (w.searches_per_month * w.topk * w.item_index_bytes / GB
-                 * S3V_DATA_PROCESSED_PER_GB)
+    processed = (w.searches_per_month * w.topk * w.item_index_bytes / TB
+                 * S3V_DATA_PROCESSED_PER_TB)
     write = 0.0  # folded into S3 PUT pricing, look up for your access pattern
     return {"storage": storage, "search": fixed + processed, "write": write,
             "total": storage + fixed + processed}

@@ -7,6 +7,7 @@ before you trust any output. Rates change. The shape of the answer does not.
 """
 
 GB = 1024 ** 3
+TB = 1024 ** 4
 SECONDS_PER_MONTH = 30 * 24 * 3600
 
 # --- rates: placeholders, go look them up ---------------------------------
@@ -14,7 +15,7 @@ DDB_STORAGE_PER_GB_MONTH = 0.25
 DDB_SEARCH_PER_GB        = 0.002
 S3V_STORAGE_PER_GB_MONTH = 0.06
 S3V_PER_MILLION_QUERIES  = 2.50
-S3V_PROCESSED_PER_GB     = 0.004
+S3V_PROCESSED_PER_TB     = 0.004   # AWS tiers this PER TB, not per GB
 
 # --- your workload ---------------------------------------------------------
 VECTORS   = 1_000_000   # how many embeddings
@@ -40,7 +41,7 @@ def monthly(partition_share):
     # S3 Vectors charges a fixed fee per query instead, so scope barely matters.
     s3v = (index_gb * S3V_STORAGE_PER_GB_MONTH
            + searches / 1_000_000 * S3V_PER_MILLION_QUERIES
-           + searches * TOPK * item_bytes / GB * S3V_PROCESSED_PER_GB)
+           + searches * TOPK * item_bytes / TB * S3V_PROCESSED_PER_TB)
     return ddb, s3v
 
 
